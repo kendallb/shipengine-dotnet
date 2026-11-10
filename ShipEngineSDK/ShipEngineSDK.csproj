@@ -20,6 +20,13 @@
 		<TargetFramework>netstandard2.0</TargetFramework>
 		<LangVersion>latest</LangVersion>
 		<Nullable>enable</Nullable>
+
+		<!--
+			Warnings that come from upstream's generated code, not from anything we changed (~1700 per build):
+			CS8669 nullable annotations in files marked auto-generated, CS9042 obsolete required members,
+			CS1570 malformed XML doc comments.
+		-->
+		<NoWarn>$(NoWarn);CS8669;CS9042;CS1570;RS0016;RS0017;RS0026;RS0036;RS0041</NoWarn>
 	</PropertyGroup>
 
 	<ItemGroup>
