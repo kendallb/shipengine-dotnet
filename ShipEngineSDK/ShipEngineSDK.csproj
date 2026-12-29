@@ -4,7 +4,7 @@
 		<PackageId>AMain.ShipEngineSDK</PackageId>
 		<PackageTags>sdk;rest;api;shipping;rates;label;tracking;cost;address;validation;normalization;fedex;ups;usps;</PackageTags>
 
-		<Version>3.2.2</Version>
+		<Version>3.2.2.1</Version>
 		<Authors>ShipEngine</Authors>
 		<Company>ShipEngine</Company>
 		<Summary>AMain's fork of the ShipEngine C# SDK for .NET</Summary>
